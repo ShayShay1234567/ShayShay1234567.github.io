@@ -3,3 +3,16 @@
 Hello, my name is Shaheer Khan. I am a 3rd year at the University of Illinois Chicago studying Electrical Engineering. This portfolio covers but is not limited to projects pertaining to Microcontrollers, PCB Design, Internship Work, Research, and a Robotics Team. 
 
 
+---
+
+# Engineering Projects
+
+## 1. PCB Design - DC-DC Buck Converter
+
+### Project Overview
+Designed and programmed an Arduino-based traffic light control system that simulates real-world intersection behavior (main road, side road, and pedestrian lights). Integrated LEDs to represent traffic signals and an ultrasonic sensor to detect vehicle presence (my hand), enabling dynamic light changes based on traffic flow.
+
+### Software Used
+-Arduino IDE
+
+### Visuals
