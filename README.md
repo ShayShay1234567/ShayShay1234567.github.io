@@ -34,6 +34,7 @@ Developed a GPU-accelerated computer vision pipeline using PyTorch and ResNet-18
 - Dataset platform: Kaggle
 
 ### Visuals
+https://github.com/ShayShay1234567/ShayShay1234567.github.io/blob/main/ResNet18_Classification_Task.ipynb 
 
 
 
