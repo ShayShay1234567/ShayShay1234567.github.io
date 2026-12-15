@@ -7,7 +7,7 @@ Hello, my name is Shaheer Khan. I am a 3rd year at the University of Illinois Ch
 
 # Engineering Projects
 
-## 1. PCB Design - DC-DC Buck Converter
+## 1. [Microcontrollers] Recreational Traffic Light System with Sensors
 
 ### Project Overview
 Designed and programmed an Arduino-based traffic light control system that simulates real-world intersection behavior (main road, side road, and pedestrian lights). Integrated LEDs to represent traffic signals and an ultrasonic sensor to detect vehicle presence (my hand), enabling dynamic light changes based on traffic flow.
